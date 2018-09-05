@@ -1,4 +1,4 @@
-##Users
+## Users
 
 |column name | data type | details|
 |:---|:---|:---|
@@ -15,7 +15,7 @@
 * index on username, unique: true
 * index on session_token, unique: true
 
-##Securities
+## Securities
 
 |column name | data type | details|
 |:---|:---|:---|
@@ -28,7 +28,7 @@
 
 * index on symbol
 
-##Watches
+## Watches
 
 |column name | data type | details|
 |:---|:---|:---|
@@ -43,7 +43,7 @@
 * index on [:security_id, :user_id], unique: true
 * index on :user_id, unique: true
 
-##Trades
+## Trades
 
 |column name | data type | details|
 |:---|:---|:---|
