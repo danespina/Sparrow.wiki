@@ -1,4 +1,4 @@
-Users
+##Users
 
 |column name | data type | details|
 |:---|:---|:---|
@@ -11,10 +11,11 @@ Users
 |buying power | float | not null|
 |created_at | datetime | not null|
 |updated_at | datetime | not null|
-index on username, unique: true
-index on session_token, unique: true
 
-Securities
+* index on username, unique: true
+* index on session_token, unique: true
+
+##Securities
 
 |column name | data type | details|
 |:---|:---|:---|
@@ -24,9 +25,11 @@ Securities
 |prev_close | float | not null|
 |created_at | datetime | not null|
 |updated_at | datetime | not null|
-index on symbol
 
-Watches
+* index on symbol
+
+##Watches
+
 |column name | data type | details|
 |:---|:---|:---|
 |id | integer | not null, primary key|
@@ -34,12 +37,14 @@ Watches
 |security_id | integer | not null, indexed, foreign key|
 |created_at | datetime | not null|
 |updated_at | datetime | not null|
-user_id references users
-stock_id references stocks
-index on [:security_id, :user_id], unique: true
-index on :user_id, unique: true
 
-Trades
+* user_id references users
+* stock_id references stocks
+* index on [:security_id, :user_id], unique: true
+* index on :user_id, unique: true
+
+##Trades
+
 |column name | data type | details|
 |:---|:---|:---|
 |id | integer | not null, primary key|
@@ -49,7 +54,8 @@ Trades
 |price | float | not null|
 |created_at | datetime | not null|
 |updated_at | datetime | not null|
-user_id references users
-securities_id references securities
-index on [:securities_id, :user_id], unique: true
-index on :user_id, unique: true
+
+* user_id references users
+* securities_id references securities
+* index on [:securities_id, :user_id], unique: true
+* index on :user_id, unique: true
