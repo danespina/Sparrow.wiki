@@ -1,23 +1,14 @@
-`{
-
+`
+{
   entities: {
-
     trades: {
-
       1: {
-
         id: 1,
-
         user_id: 1,
-
         security_id: 1,
-
         position: 2,
-
         price: 190.00
-
       },
-
       2: {
         id: 2,
         user_id: 1,
@@ -68,4 +59,5 @@
       tradeForm: ["You don't have enough buying power"]
     },
     session: { currentUserId: 1}
-}`
+}
+`
