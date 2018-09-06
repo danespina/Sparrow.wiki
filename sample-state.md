@@ -1,5 +1,4 @@
-`
-
+```
 {
   entities: {
     trades: {
@@ -61,5 +60,4 @@
     },
     session: { currentUserId: 1}
 }
-
-`
+```
