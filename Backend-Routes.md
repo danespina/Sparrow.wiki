@@ -1,8 +1,8 @@
-Backend Routes
-HTML
+# Backend Routes
+## HTML
 + `GET /` `StaticPagesController#root`
 
-API Endpoints
+## API Endpoints
 `users`
 + `GET api/users` returns net worth, buying power
 
