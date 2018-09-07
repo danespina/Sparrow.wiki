@@ -11,11 +11,11 @@
 + `DELETE /api/session` log out
 
 `securities`
-+ 'GET /api/securities` returns relevent security (from search)
++ `GET /api/securities` returns relevent security (from search)
 + 'GET /api/securities/:id` returns security
 
 `watches`
-+ 'GET /api/watches` returns watchlist
++ `GET /api/watches` returns watchlist
 + `POST /api/watches` add to watchlist
 + `DELETE /api/watches` remove from watchlist
 
