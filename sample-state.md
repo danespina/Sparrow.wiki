@@ -21,7 +21,7 @@
       1: {
         id: 1,
         username: "jack",
-        net_worth: 1000.00,
+        netWorth: 1000.00,
         buyingPower: 500.00,
         watches: [3]
       }
