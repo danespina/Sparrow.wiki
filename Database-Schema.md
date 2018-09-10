@@ -39,7 +39,7 @@
 |updated_at | datetime | not null|
 
 * user_id references users
-* security_id references securites
+* security_id references securities
 * index on [:security_id, :user_id], unique: true
 * index on :user_id, unique: true
 
