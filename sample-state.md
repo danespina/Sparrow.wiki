@@ -4,51 +4,46 @@
     trades: {
       1: {
         id: 1,
-        user_id: 1,
-        security_id: 1,
+        userId: 1,
+        securityId: 1,
         position: 2,
         price: 190.00
       },
       2: {
         id: 2,
-        user_id: 1,
-        security_id: 2,
+        userId: 1,
+        securityId: 2,
         position: 1,
         price: 85.00
       }
-    }
-    watches: {
-      1: {
-        id: 1,
-        user_id: 1,
-        security_id: 3
     }
     users: {
       1: {
         id: 1,
         username: "jack",
         net_worth: 1000.00,
-        buying_power: 500.00
+        buyingPower: 500.00,
+        watches: [3]
       }
     }
     securities: {
       1: {
         id: 1,
         symbol: "SPY",
-        current_price: 200.00,
-        prev_close: 199.00
+        currentPrice: 200.00,
+        prevClose: 199.00
       },
       2: {
         id: 2,
         symbol: "QQQ",
-        current_price: 100.00,
-        prev_close: 98.00
+        currentPrice: 100.00,
+        prevClose: 98.00
       },
       3: {
         id: 3,
         symbol: "AAPL",
-        current_price: 220.00,
-        prev_close: 215.00
+        currentPrice: 220.00,
+        prevClose: 215.00
     }
     ui:{
       loading: true/false
